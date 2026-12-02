@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Host Scout · Pipeline</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="top"><div class="logo">Host<b>Scout</b></div>
+<nav><a href="app.html">Find</a><a href="pipeline.html" class="on">Pipeline</a><a href="audit.html">Audits</a></nav></header>
+<main>
+  <div class="row" style="justify-content:space-between;margin-bottom:12px">
+    <div><h1>Recruit pipeline</h1><div class="mute">Reach hosts outside Airbnb messaging (Instagram, Facebook, email, their website). Nothing is ever sent for you.</div></div>
+    <div class="row">
+      <input id="addurl" placeholder="Paste an Airbnb listing link" style="width:280px">
+      <button id="addbtn">Add</button>
+      <button id="export">Export CSV</button>
+    </div>
+  </div>
+  <div class="stats" id="stats"></div>
+  <section class="panel" style="margin-top:16px"><h2>Which categories convert</h2><div id="catstats"></div></section>
+  <div class="row" style="margin:16px 0" id="stagefilter"></div>
+  <div id="cards"></div>
+  <div class="empty" id="empty">No hosts yet. Add them from Find or paste a listing link.</div>
+
+  <section class="panel" style="margin-top:24px">
+    <h2>Message templates</h2>
+    <p class="mute small">Variables: {first} {name} {listing} {city} {top_issue} {fix} {lift} {price} {rating}</p>
+    <div id="tpls"></div>
+    <div class="row"><button id="addtpl">+ Template</button><button class="primary" id="savetpl">Save templates</button><button id="resettpl">Reset to defaults</button></div>
+  </section>
+</main>
+<div class="toast" id="toast"></div>
+<script src="lib.js"></script>
+<script src="pipeline.js"></script>
+</body></html>

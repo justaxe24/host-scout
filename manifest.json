@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Host Scout",
+  "version": "1.1.2",
+  "description": "Find underperforming Airbnb listings, score hosts as co-hosting prospects, track outreach and build listing audits.",
+  "permissions": ["storage", "tabs", "scripting", "contextMenus"],
+  "host_permissions": ["https://www.airbnb.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Host Scout" },
+  "omnibox": { "keyword": "host" },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+}
